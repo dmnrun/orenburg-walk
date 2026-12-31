@@ -19,4 +19,46 @@
  <p>Советская, 31/13 и площадка «Атриума». <a href="https://pastvu.com/p/1455469">Позднесоветский вид</a>, <a href="https://orenday.ru/news/300625175647">фоторепортаж 2025 года</a>. Двор, торец и положение ограждений показаны предположительно. Сроки остекления лоджий приблизительны.</p>
  <p>Индивидуальные фасады 2026 года выполнены по открытым планам, изданию «Городские усадьбы Оренбурга», материалам <a href="https://okn.orb.ru/">инспекции ОКН</a> и видам зданий. Для Пушкинской, 53 использованы снимки Михаила Козлова от 23.07.2022 на <a href="https://commons.wikimedia.org/wiki/Category:Cultural_heritage_monuments_in_Orenburg">Wikimedia Commons</a> как справочные виды. Размеры отдельных деталей и дворовые фасады оценочные.</p>
  <p>Советская, 48 и 50. Веб-модели построены заново по данным OSM и проверенным источникам. Детализация фасадов и двора отличается от локальной версии. В числе источников — <a href="https://exponat-online.ru/object/147467/">описание Военного собрания</a>, <a href="https://orenlib.ru/news/sobytija-i-meroprijatija/cikl-istorija-odnogo-doma-videozarisovka-dom-kupca-troshina.html">история дома Трошина</a> и <a href="https://orenburg.media/?p=547636">сведения о двух участках «Атриума»</a>. Кобозева — <a href="https://www.msal.ru/news/Оренбург_электронное%20издание.pdf#page=41">«Городские усадьбы Оренбуржья»</a>, с. 41–44. Даты поздних переделок, дворовые фасады, кромки кровли и часть окон условны.</p>
- <p>Для сопоставления использованы <a href="https://retromap.ru/141828">план 1828 года</a>, <a href="https://retromap.ru/141926">план 1926 года</a>, открытые сведения <a href="https://ogikm.ru/">Губернаторского музея</a>, реестров наследия и уличных панорам. Ракурсы служат ориентиром для проверки зданий. Ссылки открываются у правообладателей.</p></html>
+ <p>Для сопоставления использованы <a href="https://retromap.ru/141828">план 1828 года</a>, <a href="https://retromap.ru/141926">план 1926 года</a>, открытые сведения <a href="https://ogikm.ru/">Губернаторского музея</a>, реестров наследия и уличных панорам. Ракурсы служат ориентиром для проверки зданий. Ссылки открываются у правообладателей.</p><!-- OREN-METRIKA-116590927-START -->
+<style>
+#oren-metric-choice{position:fixed;left:12px;bottom:12px;z-index:2147482000;max-width:min(340px,calc(100vw - 24px));padding:12px;background:#f8f2e7;color:#27372e;border:1px solid #87978a;border-radius:12px;font:14px/1.35 system-ui,sans-serif;box-shadow:0 2px 14px #0004}
+#oren-metric-choice p{margin:0 0 8px}#oren-metric-choice button{font:inherit;margin:4px 5px 0 0;padding:7px 10px;border:1px solid #587361;border-radius:8px;color:#27372e;background:#fff;cursor:pointer}#oren-metric-choice a{color:#23584c}#oren-metric-choice[data-compact="1"]{padding:4px 8px;box-shadow:none;background:#f8f2e7dd}#oren-metric-choice[hidden]{display:none}
+</style>
+<script>
+(function(){
+"use strict";
+if(location.protocol!=="https:" || !location.hostname.endsWith(".github.io") || !location.pathname.startsWith("/orenburg-walk/")) return;
+const key="orenburg_analytics_consent_v1", id=116590927;
+let decision=null,started=false;
+try{decision=localStorage.getItem(key)}catch(e){}
+function setChoice(value){decision=value;try{localStorage.setItem(key,value)}catch(e){}}
+function start(){
+  if(started || decision!=="yes")return;
+  started=true;
+  (function(m,e,t,r,i,k,a){
+    m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+    m[i].l=1*new Date();
+    for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
+    k=e.createElement(t);a=e.getElementsByTagName(t)[0];k.async=1;k.src=r;a.parentNode.insertBefore(k,a);
+  })(window,document,"script","https://mc.yandex.ru/metrika/tag.js?id=116590927","ym");
+  let ref="";try{const u=new URL(document.referrer);if(u.protocol==="https:"||u.protocol==="http:")ref=u.origin+u.pathname}catch(e){}
+  ym(id,"init",{ssr:true,clickmap:false,trackLinks:false,accurateTrackBounce:true,referrer:ref,url:location.origin+location.pathname});
+}
+function render(){
+  let box=document.getElementById("oren-metric-choice");
+  if(!box){box=document.createElement("aside");box.id="oren-metric-choice";box.setAttribute("aria-label","Настройки статистики");document.body.appendChild(box);}
+  function button(label,fn){let b=document.createElement("button");b.type="button";b.textContent=label;b.addEventListener("click",fn);box.appendChild(b)}
+  function show(){
+    box.replaceChildren();box.dataset.compact="0";
+    let p=document.createElement("p");p.textContent="Разрешить Яндекс Метрике собирать статистику посещений? Это помогает улучшать проект; запись действий и форм отключена.";box.appendChild(p);
+    let a=document.createElement("a");a.href="https://yandex.ru/legal/confidential/";a.target="_blank";a.rel="noopener noreferrer";a.textContent="Политика Яндекса";box.appendChild(a);box.appendChild(document.createElement("br"));
+    button("Разрешить",()=>{setChoice("yes");start();compact()});
+    button("Не разрешать",()=>{setChoice("no");if(started){location.reload()}else{compact()}})
+  }
+  function compact(){box.replaceChildren();box.dataset.compact="1";button("Статистика",show)}
+  if(decision==="yes"){start();compact()}else if(decision==="no"){compact()}else{show()}
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",render,{once:true});else render();
+})();
+</script>
+<!-- OREN-METRIKA-116590927-END --></html>
